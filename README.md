@@ -38,6 +38,7 @@ To take the generated layout from PnR completion to tape-out readiness, the next
 * **IR Drop & Electromigration (EM) Analysis:** Perform static and dynamic power integrity checks to ensure voltage stability and long-term interconnect reliability.
 
 # Final Layout
+![Final_layout_diagram](03_outcomes/final_layout.jpg)
 
 ## Author
 **Debasish Ghosh**  
