@@ -37,6 +37,8 @@ To take the generated layout from PnR completion to tape-out readiness, the next
 * **Dummy Metal Fill & Density Balancing:** Insert non-functional metal shapes to meet foundry planarization (CMP) density requirements and re-verify timing after parasitic extraction (RC extraction).
 * **IR Drop & Electromigration (EM) Analysis:** Perform static and dynamic power integrity checks to ensure voltage stability and long-term interconnect reliability.
 
+# Final Layout
+
 ## Author
 **Debasish Ghosh**  
 * **Email:** (mailto:ghosh2001debasish@gmail.com)  
