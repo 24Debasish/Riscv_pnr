@@ -8,7 +8,7 @@
 * **Synopsys PrimeTime** – Static Timing Analysis (STA)
 
 
-## Physical Design Implementation Results
+## Physical Design Implementation Flow 
 
 The following screenshots illustrate key stages of the physical design implementation, including standard-cell placement, placement legalization, and routing.
 
@@ -24,7 +24,7 @@ Standard-cell placement after legalization, with cells aligned to placement rows
 
 ![Legalized Placement](03_outcomes/legalize_placement.jpeg)
 
-### 3. Routing Layout
+### 3. Routing 
 
 Routed layout showing metal interconnections and routing implementation across the physical design.
 
@@ -56,11 +56,11 @@ Routed layout showing metal interconnections and routing implementation across t
 ## Future Scope: Physical Verification & Signoff
 To take the generated layout from PnR completion to tape-out readiness, the next phase of this project will focus on complete physical verification using industry-standard signoff tools (such as **Synopsys IC Validator** or **Siemens Calibre**):
 
-* **Design Rule Check (DRC):** Perform full-chip foundry rule verification on the final GDSII layout to ensure manufacturability (metal spacing, width, enclosure, and density rules).
+* **Design Rule Check (DRC):** Perform full-chip foundry rule verification on the final GDSII layout to ensure manufacturability.
 * **Layout Versus Schematic (LVS):** Compare the extracted layout netlist against the post-PnR gate-level netlist to verify electrical connectivity, device dimensions, and zero shorts/opens.
 * **Antenna Effect Checks:** Identify and resolve charge accumulation issues on long metal interconnects during fabrication by inserting antenna diodes or layer jumping.
 * **Electrical Rule Check (ERC):** Verify proper well/substrate taps, floating gates, and power/ground connections across all hierarchy levels.
-* **Dummy Metal Fill & Density Balancing:** Insert non-functional metal shapes to meet foundry planarization (CMP) density requirements and re-verify timing after parasitic extraction (RC extraction).
+* **Dummy Metal Fill & Density Balancing:** Insert non-functional metal shapes to meet foundry planarization (CMP) density requirements and re-verify timing after parasitic extraction.
 * **IR Drop & Electromigration (EM) Analysis:** Perform static and dynamic power integrity checks to ensure voltage stability and long-term interconnect reliability.
 
 ## Author
