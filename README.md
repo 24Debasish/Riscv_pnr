@@ -16,19 +16,22 @@ The following screenshots illustrate key stages of the physical design implement
 
 Initial standard-cell placement before legalization, showing the preliminary distribution of cells across the core area.
 
-![Unlegalized Placement](images/unlegalized_placement.png)
+![Unlegalized Placement](03_outcomes/Unlegalize_placement.jpeg)
 
 ### 2. Legalized Placement
 
 Standard-cell placement after legalization, with cells aligned to placement rows and adjusted to satisfy placement constraints.
 
-![Legalized Placement](images/legalized_placement.png)
+![Legalized Placement](03_outcomes/legalize_placement.jpeg)
 
 ### 3. Routing Layout
 
 Routed layout showing metal interconnections and routing implementation across the physical design.
 
 ![Routing Layout](03_outcomes/Route.jpg)
+
+# Final Layout
+![Final_layout_diagram](03_outcomes/final_layout.jpg)
 
 ## Challenges & Solutions
 
@@ -59,9 +62,6 @@ To take the generated layout from PnR completion to tape-out readiness, the next
 * **Electrical Rule Check (ERC):** Verify proper well/substrate taps, floating gates, and power/ground connections across all hierarchy levels.
 * **Dummy Metal Fill & Density Balancing:** Insert non-functional metal shapes to meet foundry planarization (CMP) density requirements and re-verify timing after parasitic extraction (RC extraction).
 * **IR Drop & Electromigration (EM) Analysis:** Perform static and dynamic power integrity checks to ensure voltage stability and long-term interconnect reliability.
-
-# Final Layout
-![Final_layout_diagram](03_outcomes/final_layout.jpg)
 
 ## Author
 **Debasish Ghosh**  
