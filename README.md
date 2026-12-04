@@ -5,7 +5,30 @@
 
 ## Tools Used
 * **Synopsys IC Compiler II (ICC2)** – Physical implementation (Floorplan, Placement, CTS, Routing)
-* **Synopsys PrimeTime** – Static Timing Analysis (STA) 
+* **Synopsys PrimeTime** – Static Timing Analysis (STA)
+
+
+## Physical Design Implementation Results
+
+The following screenshots illustrate key stages of the physical design implementation, including standard-cell placement, placement legalization, and routing.
+
+### 1. Unlegalized Placement
+
+Initial standard-cell placement before legalization, showing the preliminary distribution of cells across the core area.
+
+![Unlegalized Placement](images/unlegalized_placement.png)
+
+### 2. Legalized Placement
+
+Standard-cell placement after legalization, with cells aligned to placement rows and adjusted to satisfy placement constraints.
+
+![Legalized Placement](images/legalized_placement.png)
+
+### 3. Routing Layout
+
+Routed layout showing metal interconnections and routing implementation across the physical design.
+
+![Routing Layout](03_outcomes/Route.jpg)
 
 ## Challenges & Solutions
 
